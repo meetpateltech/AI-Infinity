@@ -496,6 +496,8 @@ Effortless integration. For any data, including video, wherever it is. 
 
 [Hama-Image Editing](https://www.hama.app/) - Hama is an AI-powered web application that lets you erase objects from your photo with a single brush.
 
+[Images Upscale](https://www.images-upscale.com/en/image-upscaler) - Browser-based 2x/4x AI image upscaler preserving 32-bit PNG transparency with batch ZIP export and a free lossless 300/600 DPI print metadata converter.
+
 [Let's Enhance](https://letsenhance.io/) - Automatic AI editor to increase image resolution without losing quality.
 
 [Magic Eraser](https://magicstudio.com/magiceraser/) - Remove unwanted things in seconds.
