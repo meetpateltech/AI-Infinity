@@ -472,6 +472,8 @@ Effortless integration. For any data, including video, wherever it is. 
 
 [Cradle](https://www.cradle.bio/) - Cradle helps biologists design improved proteins in record time using powerful prediction algorithms and AI design suggestions.
 
+[HealthVietnam](https://github.com/healthvietnam/healthvietnam.com) - Five clinical and nutrition AI agent skills (`SKILL.md`), a zero-auth remote MCP server (`https://healthvietnam.com/mcp`), 16 core WHO Asia-Pacific and clinical calculators (41 browser tools total), and a 15-language health knowledge hub.
+
 [Medical Diagnosis Assistant](https://medicaldiagnosticassistant.streamlit.app/) - Experience the future of healthcare with our ChatGPT-powered medical diagnostic and symptom checking tool.
 
 [Symptom Checker](https://symptomchecker.io/) - AI Powered Medical Symptom Checker.
