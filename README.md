@@ -572,6 +572,8 @@ Effortless integration. For any data, including video, wherever it is. 
 
 [Mubert](https://mubert.com/) - Worldwide copyright-protected AI-generated music via API.
 
+[Name in Tune](https://nameintune.com/) - Personalized English song gifts from names and memories, with lyric review, MP3/WAV downloads and private gift pages; paid packs from $9.
+
 [RIFFUSION](https://www.riffusion.com/) - Riffusion generates music from text prompts.
 
 [SongTell](https://www.songtell.com/) - The first ever AI-generated song meanings repository.
