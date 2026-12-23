@@ -840,6 +840,8 @@ Effortless integration. For any data, including video, wherever it is. 
 
 [Spatial](https://www.spatial.ai/) - Predict and influence customer behavior with the world's first real-time social media segmentation system.
 
+[Sprites](https://www.sprites.ai) - AI ads agent that makes your image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit.
+
 [Tweet Hunter](https://tweethunter.io/) - BUILD & MONETIZE YOUR TWITTER AUDIENCE FAST.
 
 [TweetEmote](https://www.tweetemote.com/) - The AI-Powered Tweet Assistant.
