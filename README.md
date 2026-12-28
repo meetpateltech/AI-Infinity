@@ -80,7 +80,7 @@
 
 [Audo Studio](https://audo.ai/) - Automatically removes background noise and enhances your speech using the latest advancement in audio processing and artificial intelligence. Clean your audio in seconds not hours!
 
-[CleanVideoSound](https://cleanvideosound.com/) - Browser-based video audio cleaner that extracts audio locally via FFmpeg.wasm to remove background music, wind noise, or specific sounds and remuxes losslessly to MP4 with no video upload.
+[CleanVideoSound](https://cleanvideosound.com/) - Separate speech from music in a finished video. The picture stays on your device. The browser sends the audio for full processing and assembles the MP4 locally.
 
 [Cleanvoice](https://cleanvoice.ai/) - Cleanvoice is an artificial intelligence which removes filler sounds, stuttering and mouth sounds from your podcast or audio recording.
 
