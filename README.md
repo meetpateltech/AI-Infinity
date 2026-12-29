@@ -712,6 +712,8 @@ Effortless integration. For any data, including video, wherever it is. 
 
 [ChatGPT Chrome Extension](https://chromewebstore.google.com/detail/zuvu-ai-the-ultimate-ai-a/feeonheemodpkdckaljcjogdncpiiban)- Display ChatGPT response alongside Google, Bing, DuckDuckGo Search results.
 
+[Cotton](https://www.heycotton.app/meeting-notes) - Cotton takes the notes, then gives each person a page with what they promised, to tick off. No bot joins the call and nobody else needs an account.
+
 [DeepL](https://www.deepl.com/en/translator) - Millions translate with DeepL every day.
 
 [Mem AI](https://get.mem.ai/) - Mem is the world's first AI-powered workspace that's personalized to you. Amplify your creativity, automate the mundane, and stay organized automatically.
