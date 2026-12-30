@@ -962,6 +962,8 @@ into podcasts.Listen to any article, PDF, email,etc in your podcast app.
 
 [Gling](https://www.gling.ai/) - Our AI will cut silences and bad takes for you so you can focus on your YouTube videos.
 
+[Marly Studio](https://marly.studio/) - Browser tool that finds highlight moments in long videos and stream recordings and turns them into captioned 9:16 clips (1h/week free without signup, watermarked).
+
 [Papercup](https://www.papercup.com/) - Discover the faster, more affordable way to go global with your existing video content using AI dubbing.
 
 [Perfectly Clear Video](https://eyeq.photos/automatic-ai-video-enhancement/) - Power Your Video with Perfectly Clear’s AI Automatic Video Enhancement.
